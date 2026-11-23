@@ -5,3 +5,7 @@
 03/memory
 03/array
 03/rewrite
+04/jmp
+04/compare
+04/loop
+04/array_sum

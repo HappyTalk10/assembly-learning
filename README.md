@@ -19,17 +19,6 @@ sudo apt-get install -y nasm gcc gdb binutils
 ```
 
 ## 構成
-```
-assembly-learning/
-├── README.md
-├── .gitignore
-├── 01/exit42.asm
-├── 02/calc.asm
-├── 02/hello.asm
-├── 03/memory.asm
-├── 03/array.asm
-└── 03/rewrite.asm
-```
 
 | フォルダ | ファイル | 内容 |
 | --- | --- | --- |
@@ -39,6 +28,10 @@ assembly-learning/
 | `03` | `memory.asm` | メモリの値を使って計算する（第3回） |
 | `03` | `array.asm` | 配列の要素を足し合わせる（第3回） |
 | `03` | `rewrite.asm` | 文字列を書き換えて表示する（第3回） |
+| `04` | `jmp.asm` | ジャンプで処理を飛ばす（第4回） |
+| `04` | `compare.asm` | 2つの値のうち大きい方を返す（第4回） |
+| `04` | `loop.asm` | 1から10までの合計を求める（第4回） |
+| `04` | `array_sum.asm` | 配列の合計をループで求める（第4回） |
 
 ## ビルドと実行
 
