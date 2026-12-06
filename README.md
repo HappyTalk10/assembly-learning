@@ -35,6 +35,10 @@ sudo apt-get install -y nasm gcc gdb binutils
 | `05` | `stack.asm` | スタックで2つの値を入れ替える（第5回） |
 | `05` | `func.asm` | 関数を2つ作って呼び出す（第5回） |
 | `05` | `save.asm` | レジスタを退避する関数（第5回） |
+| `06` | `add.c` | 足し算の関数。`gcc -S` でアセンブリに変換して読む（第6回） |
+| `06` | `sum.c` | 1からnまでの合計を求める関数。同上（第6回） |
+| `06` | `asmlib.asm` | アセンブラで書いた関数（`add_asm`、`sum_array`）（第6回） |
+| `06` | `main.c` | アセンブラの関数を呼び出すC言語のプログラム（第6回） |
 
 ## ビルドと実行
 
@@ -49,3 +53,21 @@ echo $?
 ```
 
 他のファイルも、ファイル名を置き換えて同じ手順で実行できます。
+
+## 第6回（Cとの連携）のビルドと実行
+
+`06` では、アセンブラのファイルとC言語のファイルを、`gcc` でまとめてビルドします。
+
+```bash
+cd 06
+nasm -f elf64 asmlib.asm -o asmlib.o
+gcc main.c asmlib.o -o main
+./main
+```
+
+`add.c` と `sum.c` は、アセンブリ言語に変換して読むためのファイルです。
+
+```bash
+gcc -S -O0 -masm=intel add.c
+cat add.s
+```
